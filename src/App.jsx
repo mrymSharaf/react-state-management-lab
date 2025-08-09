@@ -129,6 +129,7 @@ function App() {
     newFighters.sort((a, b) => (
       a.id - b.id
     ))
+    setZombieFighters(newFighters)
 
     const updatedTeam = [...team]
     const removedFighter = updatedTeam.indexOf(zombieFighter)
